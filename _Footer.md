@@ -1,0 +1,1 @@
+[[Home]] | [[Installation]] | [[Make Your First Call]] | [[FAQ|Frequently Asked Questions]] | [Report Issues](https://github.com/MOLPay/Magento_Plugin/issues)
