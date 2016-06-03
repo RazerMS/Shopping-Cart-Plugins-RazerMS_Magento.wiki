@@ -1,4 +1,3 @@
-**Version 1.x**
 1. Login as Magento Store Admin and navigate to menu _**`System`**_ > _**`Configuration`**_ > _**`Advanced`**_.
 
 2. Under panel _**`Disabled Module Output`**_, please ensure that _**`Mage_MOLPay`**_ module is on _**`Enable`**_ state.
