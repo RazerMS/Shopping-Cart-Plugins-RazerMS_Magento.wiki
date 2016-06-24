@@ -1,13 +1,18 @@
 **Version 1.x**
 
-1. **Download** plugin file [here](https://github.com/MOLPay/Magento_Plugin/tree/Version-1.9.2.x/dist) (MOLPay Magento Plugin for Version 1.9.2.X.zip) and Extract/Unzip the files. You will get the following files and folders under the main folder _**`app/`**_
-  * _**`etc/modules/Mage_MOLPay.xml`**_
-  * _**`code/local/Mage/MOLPay/`**_
+1. **Download** plugin file [here](https://github.com/MOLPay/Magento_Plugin/tree/Version-1.9.2.x/dist) (MOLPay Plugin for Magento Version 1.9.2.X.zip) and Extract/Unzip the files. You will get the following folder that consist plugin files.
 
 2. Upload or copy those file and folder into Magento root directory (installed folder) and its subdirectories<br>
   <i>This won't replace any of your Magento system core file</i>
-  * _**`<MagentoRoot>/app/etc/modules/Mage_MOLPay.xml`**_
-  * _**`<MagentoRoot>/app/code/local/Mage/MOLPay/`**_
+  * _**`<MagentoRoot>/app/`**_
+
+**Version 1.x (Seamless Integration)**
+
+1. **Download** plugin file [here](https://github.com/MOLPay/Magento_Plugin/tree/Version-1.9.2.x/dist) (MOLPay Seamless Plugin for Magento Version 1.9.2.X.zip) and Extract/Unzip the files. You will get the following folder that consist plugin files.
+
+2. Upload or copy those file and folder into Magento root directory (installed folder) and its subdirectories<br>
+  <i>This won't replace any of your Magento system core file</i>
+  * _**`<MagentoRoot>/app/`**_
 
 **Version 2.0**
 
