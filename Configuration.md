@@ -41,3 +41,25 @@ and MOLPay _**`Verify Key`**_ and also change New order status to _**`pending`**
     * Set enable Notification IPN to YES.
     * Callback URL : http://_**`xxxxxxxxxxxxxx`**_/index.php/molpayseamless/paymentmethod/callback/
     * Set enable Callback IPN to YES.
+
+***
+
+**Version 2.0**
+
+1. Login as Magento Store Admin and navigate to menu _**`Store`**_ > _**`Configuration`**_.
+
+2. Now access the _**`Sales`**_ > _**`Payment Methods`**_ menu. 
+
+3. Select _**`MOLPay Seamless Integration`**_ and click _**`Configure`**_.
+
+4. Fill in your _**`Merchant ID`**_ and _**`Verify Key`**_.
+
+5. Then _**`Save`**_ to save the setting.
+
+5. Login to _**`MOLPay Merchant Admin`**_, navigate to _**`Merchant Profile`**_ page. Scroll down until you see _**`Return URL`**_, _**`Notification URL`**_ and _**`Callback URL`**_. Fill in the value at textbox as below:
+    * Return URL : http://_**`xxxxxxxxxxxxxx`**_/seamless/
+    * Set enable Return IPN to YES.
+    * Notification URL : http://_**`xxxxxxxxxxxxxx`**_/seamless/
+    * Set enable Notification IPN to YES.
+    * Callback URL : http://_**`xxxxxxxxxxxxxx`**_/seamless/
+    * Set enable Callback IPN to YES.
