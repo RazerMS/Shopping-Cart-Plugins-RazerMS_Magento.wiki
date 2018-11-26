@@ -11,7 +11,7 @@
 5. Under panel _**`MOLPay payment method`**_ . Again, please ensure it's on _**`enable`**_ state. Insert the MOLPay _**`Merchant ID`**_ 
 and MOLPay _**`Verify Key`**_ and also change New order status to _**`pending`**_. Then _**`save`**_ the config
 
-5. Login to _**`MOLPay Merchant Admin`**_, navigate to _**`Merchant Profile`**_ page. Scroll down until you see _**`Return URL`**_, _**`Notification URL`**_ and _**`Callback URL`**_. Fill in the value at textbox as below:
+5. Login to _**`MOLPay Merchant Admin`**_, navigate to _**`Transaction`**_ >> _**`Transaction Settings`**_ >> find _**`End Point Setting`**_ . Scroll down until you see _**`Return URL`**_, _**`Notification URL`**_ and _**`Callback URL`**_. Fill in the value at textbox as below:
     * Return URL : http://_**`xxxxxxxxxxxxxx`**_/index.php/molpay/paymentmethod/success/
     * Set enable Return IPN to YES.
     * Notification URL : http://_**`xxxxxxxxxxxxxx`**_/index.php/molpay/paymentmethod/notification/
@@ -34,7 +34,7 @@ and MOLPay _**`Verify Key`**_ and also change New order status to _**`pending`**
 5. Under panel _**`MOLPay Seamless Integration`**_ . Again, please ensure it's on _**`enable`**_ state. Insert the MOLPay _**`Merchant ID`**_ 
 and MOLPay _**`Verify Key`**_ and also change New order status to _**`pending`**_. Then _**`save`**_ the config
 
-5. Login to _**`MOLPay Merchant Admin`**_, navigate to _**`Merchant Profile`**_ page. Scroll down until you see _**`Return URL`**_, _**`Notification URL`**_ and _**`Callback URL`**_. Fill in the value at textbox as below:
+5. Login to _**`MOLPay Merchant Admin`**_, navigate to _**`Transaction`**_ >> _**`Transaction Settings`**_ >> find _**`End Point Setting`**_ . Scroll down until you see _**`Return URL`**_, _**`Notification URL`**_ and _**`Callback URL`**_. Fill in the value at textbox as below:
     * Return URL : http://_**`xxxxxxxxxxxxxx`**_/index.php/molpayseamless/paymentmethod/success/
     * Set enable Return IPN to YES.
     * Notification URL : http://_**`xxxxxxxxxxxxxx`**_/index.php/molpayseamless/paymentmethod/notification/
@@ -56,7 +56,7 @@ and MOLPay _**`Verify Key`**_ and also change New order status to _**`pending`**
 
 5. Then _**`Save`**_ to save the setting.
 
-5. Login to _**`MOLPay Merchant Admin`**_, navigate to _**`Merchant Profile`**_ page. Scroll down until you see _**`Return URL`**_, _**`Notification URL`**_ and _**`Callback URL`**_. Fill in the value at textbox as below:
+5. Login to _**`MOLPay Merchant Admin`**_, navigate to _**`Transaction`**_ >> _**`Transaction Settings`**_ >> find _**`End Point Setting`**_ . Scroll down until you see _**`Return URL`**_, _**`Notification URL`**_ and _**`Callback URL`**_. Fill in the value at textbox as below:
     * Return URL : http://_**`xxxxxxxxxxxxxx`**_/seamless/
     * Set enable Return IPN to YES.
     * Notification URL : http://_**`xxxxxxxxxxxxxx`**_/seamless/
