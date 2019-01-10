@@ -44,7 +44,7 @@ and MOLPay _**`Verify Key`**_ and also change New order status to _**`pending`**
 
 ***
 
-**Version 2.0 and above** 
+**Version 2.0** 
 
 1. Login as Magento Store Admin and navigate to menu _**`Store`**_ > _**`Configuration`**_.
 
