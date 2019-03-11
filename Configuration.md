@@ -80,9 +80,9 @@ and MOLPay _**`Verify Key`**_ and also change New order status to _**`pending`**
 
 7. Select the channels in _**`Channel Payments`**_ based on channel subscription in your MOLPay account only 
 
-7. Then _**`Save`**_ to save the setting.
+8. Then _**`Save`**_ to save the setting.
 
-5. Login to _**`MOLPay Merchant Admin`**_, navigate to _**`Transaction`**_ >> _**`Transaction Settings`**_ >> find _**`End Point Setting`**_ . Scroll down until you see _**`Return URL`**_, _**`Notification URL`**_ and _**`Callback URL`**_. Fill in the value at textbox as below:
+9. Login to _**`MOLPay Merchant Admin`**_, navigate to _**`Transaction`**_ >> _**`Transaction Settings`**_ >> find _**`End Point Setting`**_ . Scroll down until you see _**`Return URL`**_, _**`Notification URL`**_ and _**`Callback URL`**_. Fill in the value at textbox as below:
     * Return URL : http://_**`xxxxxxxxxxxxxx`**_/seamless/
     * Set enable Return IPN to YES.
     * Notification URL : http://_**`xxxxxxxxxxxxxx`**_/seamless/
