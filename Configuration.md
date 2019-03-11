@@ -90,7 +90,3 @@ and MOLPay _**`Verify Key`**_ and also change New order status to _**`pending`**
     * Callback URL : http://_**`xxxxxxxxxxxxxx`**_/seamless/
     * Set enable Callback IPN to YES.
 
-Below are images when configure the Payment Method Setting on MOLPay Seamless plugin in Admin site:
-
-1- Payment Method > MOLPay Seamless Setting
-
